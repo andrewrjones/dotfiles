@@ -119,3 +119,6 @@ export PATH="/opt/homebrew/bin:$PATH"
 
 # AWS
 export AWS_PAGER=""
+
+# Docker
+export DOCKER_CLI_HINTS=false
