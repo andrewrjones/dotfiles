@@ -125,3 +125,6 @@ export DOCKER_CLI_HINTS=false
 
 # Grafana MCP
 export GRAFANA_SERVICE_ACCOUNT_TOKEN="$(security find-generic-password -a "$USER" -s grafana-mcp-token -w)"
+
+# Localstack auth token
+export LOCALSTACK_AUTH_TOKEN="$(security find-generic-password -a "$USER" -s localstack-auth-token -w)"
