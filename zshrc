@@ -120,6 +120,7 @@ export PATH="/opt/homebrew/bin:$PATH"
 # AWS
 export AWS_PAGER=""
 export JSII_SILENCE_WARNING_UNTESTED_NODE_VERSION=1
+export EMULATOR_TELEMETRY=1
 
 # Docker
 export DOCKER_CLI_HINTS=false
